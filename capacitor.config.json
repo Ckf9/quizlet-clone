@@ -1,0 +1,8 @@
+{
+  "appId": "com.armaan.quizlet",
+  "appName": "Quizlet",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}
