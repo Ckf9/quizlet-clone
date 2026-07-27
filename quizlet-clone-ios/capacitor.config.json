@@ -1,0 +1,6 @@
+{
+  "appId": "com.armaan.quizlet",
+  "appName": "Quizlet Clone iOS",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
